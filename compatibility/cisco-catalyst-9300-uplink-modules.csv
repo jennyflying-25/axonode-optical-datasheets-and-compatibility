@@ -1,0 +1,503 @@
+Uplink_Module_PID,Cisco_OEM_Transceiver_PID,Uplink_Module_Description
+C9300X-NM-8M,Cat6a/Cat7 Ethernet Cable,Catalyst 9300X 8x 10G/1G Multigigabit Network Module
+C9300X-NM-8Y,GLC-GE-100FX,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-H25G-CU1M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-H25G-CU2M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-H25G-CU3M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-H25G-CU5M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-25G-AOC1M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-25G-AOC2M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-25G-AOC3M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-25G-AOC5M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-25G-AOC7M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-25G-AOC10M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-25G-SR-S,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-SR,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-SR-S,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-SR-X,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-LR,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-LR-S,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-LR-X,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-ER,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-ER-S,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-ZR,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-ZR-S,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-BXD-I,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-BXU-I,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-BX40D-I,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-BX40U-I,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-H10GB-ACU7M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-H10GB-ACU10M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-AOC1M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-AOC2M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-AOC3M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-AOC5M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-AOC7M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-AOC10M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,DWDM-SFP10G-XX.XX,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,CWDM-SFP10G-XXXX,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-T,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-TE,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-BX-D,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-BX-U,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-BX40-D-I,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-BX40-U-I,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-BX80-D-I,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-BX80-U-I,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-BX40-DA-I,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-EX-SMD,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-GE-T,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-SX-MM-RGD,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-LX-SM-RGD,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-ZX-SM-RGD,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-SX-MMD,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-LH-SMD,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,GLC-ZX-SMD,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,CWDM-SFP-XXXX,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,DWDM-SFP-XXXX,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10/25G-CSR-S,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10/25G-LR-S,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,DWDM-SFP10G-C-S,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-25G-AOC4M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-H25G-CU1.5M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-H25G-CU2.5M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-H25G-CU4M,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-8Y,SFP-10G-T-X,Catalyst 9300X 8x 25G/10G/1G Network Module
+C9300X-NM-2C,QSFP-100G-SR4-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-CWDM4-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-PSM4-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-LR4-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-SM-SR,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-ER4L-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-40/100-SRBD,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-FR-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-CU1M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-CU2M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-CU3M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-CU5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4SFP25G-CU1M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4SFP25G-CU2M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4SFP25G-CU3M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4SFP25G-CU5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-AOC1M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-AOC2M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-AOC3M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-AOC5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-AOC7M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-AOC10M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-AOC15M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-AOC20M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-AOC25M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-AOC30M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-H25G-CU1M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-H25G-CU2M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-H25G-CU3M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-H25G-CU5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-25G-AOC1M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-25G-AOC2M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-25G-AOC3M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-25G-AOC5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-25G-AOC7M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-25G-AOC10M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-25G-SR-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-SR,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-SR-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-LR,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-LR-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-ER,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-ER-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-ZR,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-ZR-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-H10GB-ACU7M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-H10GB-ACU10M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-AOC1M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-AOC2M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-AOC3M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-AOC5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-AOC7M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10G-AOC10M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,DWDM-SFP10G-XX.XX,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,GLC-T,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,GLC-TE,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,GLC-BX-D,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,GLC-BX-U,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-40G-SR4,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-40G-SR4-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-40G-SR-BD,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4X10G-LR-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-40G-LR4-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-40G-LR4,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-40G-ER4,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,WSP-Q40GLR4L,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4X10G-AC7M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4X10G-AC10M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-CU5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-CU3M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-CU1M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-ACU7M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-ACU10M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4X10G-AOC1M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4X10G-AOC2M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4X10G-AOC3M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4X10G-AOC5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4X10G-AOC7M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-4X10G-AOC10M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-AOC1M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-AOC2M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-AOC3M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-AOC5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-AOC7M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-AOC10M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-AOC15M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-AOC20M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,GLC-EX-SMD,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-GE-T,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,GLC-SX-MM-RGD,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,GLC-LX-SM-RGD,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,GLC-ZX-SM-RGD,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,GLC-SX-MMD,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,GLC-LH-SMD,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,GLC-ZX-SMD,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-AOC25M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-AOC30M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10/25G-CSR-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-CU0-5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-CU2M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-H40G-CU4M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-10/25G-LR-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-25G-AOC4M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-40G-CSR-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-H25G-CU1.5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-H25G-CU2.5M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,SFP-H25G-CU4M,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-DR-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-LR-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-ERL-S,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-SL4,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-2C,QSFP-100G-SR1.2,Catalyst 9300X 2x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-SR4-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-CWDM4-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-PSM4-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-LR4-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-SM-SR,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-ER4L-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-40/100-SRBD,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-FR-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-CU1M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-CU2M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-CU3M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-CU5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4SFP25G-CU1M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4SFP25G-CU2M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4SFP25G-CU3M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4SFP25G-CU5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-AOC1M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-AOC2M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-AOC3M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-AOC5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-AOC7M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-AOC10M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-AOC15M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-AOC20M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-AOC25M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-AOC30M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-H25G-CU1M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-H25G-CU2M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-H25G-CU3M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-H25G-CU5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-25G-AOC1M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-25G-AOC2M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-25G-AOC3M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-25G-AOC5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-25G-AOC7M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-25G-AOC10M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-25G-SR-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-SR,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-SR-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-LR,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-LR-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-ER,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-ER-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-ZR,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-ZR-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-H10GB-ACU7M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-H10GB-ACU10M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-AOC1M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-AOC2M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-AOC3M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-AOC5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-AOC7M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10G-AOC10M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,DWDM-SFP10G-XX.XX,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,GLC-T,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,GLC-TE,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,GLC-BX-D,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,GLC-BX-U,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-40G-SR4,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-40G-SR4-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-40G-SR-BD,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4X10G-LR-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-40G-LR4-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-40G-LR4,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-40G-ER4,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,WSP-Q40GLR4L,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4X10G-AC7M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4X10G-AC10M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-CU5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-CU3M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-CU1M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-ACU7M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-ACU10M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4X10G-AOC1M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4X10G-AOC2M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4X10G-AOC3M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4X10G-AOC5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4X10G-AOC7M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-4X10G-AOC10M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-AOC1M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-AOC2M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-AOC3M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-AOC5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-AOC7M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-AOC10M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-AOC15M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-AOC20M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,GLC-EX-SMD,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-GE-T,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,GLC-SX-MM-RGD,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,GLC-LX-SM-RGD,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,GLC-ZX-SM-RGD,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,GLC-SX-MMD,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,GLC-LH-SMD,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,GLC-ZX-SMD,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-AOC25M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-AOC30M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10/25G-CSR-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-CU0-5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-CU2M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-H40G-CU4M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-10/25G-LR-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-25G-AOC4M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-40G-CSR-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-H25G-CU1.5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-H25G-CU2.5M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,SFP-H25G-CU4M,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-DR-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-LR-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-ERL-S,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-SL4,Catalyst 9300X 4x 100G/40G Network Module
+C9300X-NM-4C,QSFP-100G-SR1.2,Catalyst 9300X 4x 100G/40G Network Module
+C9300-NM-4G,GLC-GE-100FX,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-T,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-TE,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-BX-D,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-BX-U,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-BX40-D-I,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-BX40-U-I,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-BX80-D-I,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-BX80-U-I,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-BX40-DA-I,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-EX-SMD,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,SFP-GE-T,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-SX-MM-RGD,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-LX-SM-RGD,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-ZX-SM-RGD,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-SX-MMD,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,GLC-LH-SMD,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,CWDM-SFP-XXXX,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4G,DWDM-SFP-XXXX,Catalyst 9300 Series 4x 1G Network Module
+C9300-NM-4M,Cat6a/Cat7 Ethernet Cable,Catalyst 9300 Series 4x Multigigabit Network Module
+C9300-NM-8X,GLC-GE-100FX,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-SR,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-SR-S,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-SR-X,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-LRM,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-LR,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-LR-S,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-LR-X,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-ER,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-ER-S,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-ZR,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-ZR-S,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-BXD-I,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-BXU-I,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-BX40D-I,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-BX40U-I,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-H10GB-CU1M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-H10GB-CU3M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-H10GB-CU5M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-H10GB-ACU7M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-H10GB-ACU10M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-AOC1M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-AOC2M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-AOC3M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-AOC5M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-AOC7M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-10G-AOC10M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,DWDM-SFP10G-XX.XX,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,CWDM-SFP10G-XXXX,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-T,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-TE,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-BX-D,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-BX-U,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-BX40-D-I,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-BX40-U-I,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-BX80-D-I,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-BX80-U-I,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-BX40-DA-I,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-EX-SMD,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-GE-T,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-SX-MM-RGD,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-LX-SM-RGD,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-ZX-SM-RGD,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-SX-MMD,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-LH-SMD,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,GLC-ZX-SMD,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,CWDM-SFP-XXXX,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,DWDM-SFP-XXXX,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-H10GB-CU1-5M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-H10GB-CU2M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,SFP-H10GB-CU2-5M,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-8X,DWDM-SFP10G-C-S,Catalyst 9300 Series 8x 10G/1G Network Module
+C9300-NM-2Q,QSFP-40/100-SRBD,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-SR,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-SR-S,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-LR,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-LR-S,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-ER,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-ER-S,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-ZR,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-ZR-S,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-H10GB-CU1M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-H10GB-CU3M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-H10GB-CU5M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-H10GB-ACU7M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-H10GB-ACU10M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-AOC1M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-AOC2M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-AOC3M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-AOC5M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-AOC7M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-10G-AOC10M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,GLC-T,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,GLC-TE,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,GLC-BX-D,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,GLC-BX-U,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-40G-SR4,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-40G-CSR4,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-40G-SR4-S,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-40G-SR-BD,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4X10G-LR-S,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-40G-LR4-S,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-40G-LR4,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-40G-ER4,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,WSP-Q40GLR4L,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4SFP10G-CU5M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4SFP10G-CU3M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4SFP10G-CU1M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4X10G-AC7M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4X10G-AC10M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-CU5M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-CU3M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-CU1M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-ACU7M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-ACU10M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4X10G-AOC1M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4X10G-AOC2M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4X10G-AOC3M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4X10G-AOC5M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4X10G-AOC7M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4X10G-AOC10M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-AOC1M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-AOC2M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-AOC3M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-AOC5M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-AOC7M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-AOC10M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-AOC15M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-AOC20M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,GLC-EX-SMD,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,GLC-SX-MM-RGD,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,GLC-LX-SM-RGD,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,GLC-ZX-SM-RGD,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,GLC-SX-MMD,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,GLC-LH-SMD,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,GLC-ZX-SMD,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-AOC25M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-AOC30M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-H10GB-CU1-5M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-H10GB-CU2M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,SFP-H10GB-CU2-5M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4SFP10G-CU2M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-4SFP10G-CU4M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-CU0-5M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-CU2M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-H40G-CU4M,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Q,QSFP-40G-CSR-S,Catalyst 9300 Series 2x 40G Network Module
+C9300-NM-2Y,GLC-GE-100FX,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H25G-CU1M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H25G-CU2M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H25G-CU3M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H25G-CU5M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-25G-AOC1M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-25G-AOC2M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-25G-AOC3M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-25G-AOC5M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-25G-AOC7M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-25G-AOC10M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-25G-SR-S,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-SR,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-SR-S,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-SR-X,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-LR,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-LR-S,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-LR-X,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-ER,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-ER-S,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-BXD-I,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-BXU-I,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-BX40D-I,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-BX40U-I,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H10GB-CU1M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H10GB-CU3M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H10GB-CU5M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H10GB-ACU7M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H10GB-ACU10M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-AOC1M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-AOC2M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-AOC3M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-AOC5M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-AOC7M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10G-AOC10M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,CWDM-SFP10G-XXXX,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-T,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-TE,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-BX-D,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-BX-U,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-BX40-D-I,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-BX40-U-I,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-BX80-D-I,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-BX80-U-I,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-BX40-DA-I,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-EX-SMD,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-GE-T,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-SX-MM-RGD,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-LX-SM-RGD,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-ZX-SM-RGD,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-SX-MMD,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-LH-SMD,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,GLC-ZX-SMD,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,CWDM-SFP-XXXX,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,DWDM-SFP-XXXX,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H10GB-CU1-5M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H10GB-CU2M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H10GB-CU2-5M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10/25G-CSR-S,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10/25G-LR-S,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,DWDM-SFP10G-C-S,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-25G-AOC4M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H25G-CU1.5M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H25G-CU2.5M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-H25G-CU4M,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10/25G-BXD-I,Catalyst 9300 Series 2x 25G/10G/1G Network Module
+C9300-NM-2Y,SFP-10/25G-BXU-I,Catalyst 9300 Series 2x 25G/10G/1G Network Module
